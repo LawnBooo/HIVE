@@ -1,0 +1,203 @@
+body {
+    background-image: url("../img/Linked Path Group.svg"),
+                      url("../img/Linked Path Group 2.png"),
+                      url("../img/Linked Path Group 3.png");
+    background-position: top left, center;   /* позиции картинок */
+    background-repeat: repeat, no-repeat;    /* первая повторяется, вторая — нет */
+    background-size: auto, cover;            /* размер: первая как есть, вторая на весь экран */
+    background-color: #FBFAF5;
+    font-family: 'Ysabeau SC', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-title, .admin-subtitle {
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 60px 0;
+}
+
+/* Навигация */
+.nav-button {
+    text-decoration: none;
+    font-weight: 600;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 24px;
+    color: #32241A;
+    transition: color 0.3s ease;
+}
+.nav-button:hover {
+    color: #32241A;
+}
+
+/* Навбар */
+.admin-nav {
+    background: #FECE00;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 20%;
+    height: 80px;
+    gap: 40px;
+}
+
+.logo {
+    width: 80px;                     /* Ширина логотипа */
+    height: 60px;                     /* Высота логотипа */
+    background-image: url('../img/лого.png');
+    background-size: contain;         /* Логотип полностью помещается в блок */
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.product-image {
+    width: 70px;                     /* Ширина логотипа */
+    height: 30px;                     /* Высота логотипа */
+    cursor: pointer;
+}
+
+.admin-nav .menu {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0 auto;
+    padding: 0;
+    align-items: center;
+}
+.admin-nav .menu li a {
+    text-decoration: none;
+    font-weight: 600;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    font-size: 18px;
+    color: #32241A;
+    transition: color 0.3s ease;
+}
+
+.admin-container {
+    position: relative;
+    background-color: #FECE00;
+    padding: 20px 40px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.products-grid {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex: 1;
+}
+
+.product-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.product-card li {
+    margin-bottom: 12px;
+}
+
+.product-card a {
+    text-decoration: none;
+    color: #32241A;
+    font-weight: 600;
+    font-size: 18px;
+    font-family: 'Yanone Kaffeesatz', sans-serif;
+    transition: color 0.3s;
+}
+
+.product-badge {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.product-badge img {
+    width: 800px;
+    height: auto;
+}
+
+.weight-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.weight-container img {
+    width: 800px;
+    height: auto;
+}
+
+.product-price {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.product-price img {
+    width: 600px;
+    height: auto;
+}
+
+.product-content {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: 3;
+}
+
+.bee5, .bee6, .bee7, .bee8 {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.bee5 { top: 0%; left: 30%; background-image: url('../img/bee1.png'); }
+.bee6 { top: 10%; left: 60%; background-image: url('../img/bee2.png'); }
+.bee7 { top: 50%; left: 40%; background-image: url('../img/bee3.png'); }
+
+.logofo {
+    width: 200px;
+    height: 60px;
+    background-image: url('../img/лого.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.socialmed {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.socialmed img {
+    width: 40px;
+    height: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    object-fit: contain;
+}
+
+.socialmed img:hover {
+    transform: scale(1.2);
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О нас</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'main/css/excursions.css' %}">
+<script src="{% static 'main/js/script.js' %}"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@400;600;700&family=Ysabeau+SC:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Навигация -->
+    <header>
+        <nav class="navbar">
+            <div class="logo"></div>
+            <ul class="menu">
+                <li><a href="{% url 'about' %}">О НАС</a></li>
+                <li><a href="{% url 'excursions' %}">ЭКСКУРСИИ</a></li>
+                <li><a href="{% url 'delivery' %}">ДОСТАВКА И ОПЛАТА</a></li>
+                <li><a href="{% url 'products' %}">ПРОДУКЦИЯ</a></li>
+                <li><a href="{% url 'contacts' %}">РЕГИСТРАЦИЯ</a></li>
+            </ul>
+            <div class="card-large">
+                <img src="{% static 'main/img/cart-large.svg' %}" alt="Корзина">
+            </div>
+        </nav>
+    </header>
+
+<main>
+    <section class="info">
+        <h2>ЭКСКУРСИИ</h2>
+        <p> Мы приглашаем вас в удивительное путешествие в мир пчёл! На нашей пасеке «Дивный улей» можно не только увидеть,<br>
+            как живут пчелиные семьи, но и самим попробовать себя в роли пчеловода.
+            Во время экскурсии вы узнаете, как устроен улей,<br>
+            чем заняты пчёлы в разные времена года, и как рождается настоящий мёд. Мы покажем вам процесс работы пасеки и дадим<br>
+            возможность попробовать мёд прямо из сот — свежий, ароматный и живой.
+        
+        <br>Для тех, кто хочет большего, мы проводим увлекательные мастер-классы по изготовление свечей из натурального воска, <br>
+            добыче мёда и знакомство с полезными продуктами пчеловодства. Это отличный отдых для всей семьи, возможность прикоснуться<br>
+            к природе и провести время с пользой и удовольствием. Дети будут в восторге от живого общения с пчёлами, а взрослые найдут<br>
+            вдохновение и новые знания.
+            <br>
+            <br>Добро пожаловать в «Дивный улей» — за сладкими впечатлениями и полезным опытом!</p>
+    </section>
+    
+    <section class="contacts">
+        <div class="contacts-info">
+            
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="beesss">
+        <div class="bee bee5"></div>
+        <div class="bee bee6"></div>
+        <div class="bee bee7"></div>
+        <div class="bee bee8"></div>
+    </div>
+        
+        <div class="footer-main">
+            <div class="logofo"></div>
+
+    
+        <div class="footer-container">
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">О НАС</a></li>
+                    <li><a href="#">ЭКСКУРСИИ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">ДОСТАВКА И ОПЛАТА</a></li>
+                    <li><a href="#">ПРОДУКЦИЯ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="socialmed">
+            <a href="https://vk.com/divuley"><img src="{% static 'main/img/VK.svg' %}" alt="vk"></a>
+            <a href="#"><img src="{% static 'main/img/what.svg' %}" alt="wa"></a>
+            <a href="https://t.me/divuley"><img src="{% static 'main/img/TG.svg' %}" alt="tg"></a>
+        </div>
+    </div>
+</footer> 
+</main>
+</body>
+</html>

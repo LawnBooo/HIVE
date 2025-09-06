@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Восковые свечи</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'main/css/products.css' %}">
+<script src="{% static 'main/js/script.js' %}"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@400;600;700&family=Ysabeau+SC:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+
+<!-- Навигация -->
+    <header>
+        <nav class="navbar">
+            <div class="logo"></div>
+            <ul class="menu">
+                <li><a href="{% url 'about' %}">О НАС</a></li>
+                <li><a href="{% url 'excursions' %}">ЭКСКУРСИИ</a></li>
+                <li><a href="{% url 'delivery' %}">ДОСТАВКА И ОПЛАТА</a></li>
+                <li><a href="{% url 'products' %}">ПРОДУКЦИЯ</a></li>
+                <li><a href="{% url 'contacts' %}">РЕГИСТРАЦИЯ</a></li>
+            </ul>
+            <div class="card-large">
+                <img src="{% static 'main/img/cart-large.svg' %}" alt="Корзина">
+            </div>
+        </nav>
+    </header>
+<main>
+<section>
+     <h1>ВОСКОВЫЕ СВЕЧИ</h1>
+    
+    {% for product in products %}
+<div class="product-card">
+    {% if product.image %}
+    <img src="{{ product.image.url }}" alt="{{ product.title }}" class="product-image">
+    {% endif %}
+    
+    {% if product.is_featured %}
+    <div class="product-badge">Рекомендуем</div>
+    {% endif %}
+    
+    <div class="product-content">
+        <h3 class="product-title">{{ product.title }}</h3>
+        <p class="product-subtitle">{{ product.short_description }}</p>
+        
+        <div class="weight-container">
+            <span class="product-weight">{{ product.weight }}</span>
+        </div>
+        
+        <div class="product-price">{{ product.price }} ₽</div>
+        
+        <p class="product-description">
+            {{ product.detailed_description|truncatewords:30 }}
+        </p>
+        
+        <a href="#" class="info-button">Подробная информация о продукте</a>
+    </div>
+</div>
+{% empty %}
+<div class="no-products">
+    <p>Товары не найдены</p>
+</div>
+{% endfor %}
+</section>
+    
+    
+</main>
+
+<footer class="footer">
+    <div class="beesss">
+        <div class="bee bee5"></div>
+        <div class="bee bee6"></div>
+        <div class="bee bee7"></div>
+        <div class="bee bee8"></div>
+    </div>
+        
+        <div class="footer-main">
+            <div class="logofo"></div>
+
+    
+        <div class="footer-container">
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">О НАС</a></li>
+                    <li><a href="#">ЭКСКУРСИИ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <ul>
+                    <li><a href="#">ДОСТАВКА И ОПЛАТА</a></li>
+                    <li><a href="#">ПРОДУКЦИЯ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="socialmed">
+            <a href="https://vk.com/divuley"><img src="{% static 'main/img/VK.svg' %}" alt="vk"></a>
+            <a href="#"><img src="{% static 'main/img/what.svg' %}" alt="wa"></a>
+            <a href="https://t.me/divuley"><img src="{% static 'main/img/TG.svg' %}" alt="tg"></a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

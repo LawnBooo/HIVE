@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>О нас</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'main/css/info.css' %}">
+<script src="{% static 'main/js/script.js' %}"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Yanone+Kaffeesatz:wght@400;600;700&family=Ysabeau+SC:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Навигация -->
+    <header>
+        <nav class="navbar">
+            <div class="logo"></div>
+            <ul class="menu">
+                <li><a href="{% url 'about' %}">О НАС</a></li>
+                <li><a href="{% url 'excursions' %}">ЭКСКУРСИИ</a></li>
+                <li><a href="{% url 'delivery' %}">ДОСТАВКА И ОПЛАТА</a></li>
+                <li><a href="{% url 'products' %}">ПРОДУКЦИЯ</a></li>
+                <li><a href="{% url 'contacts' %}">КОНТАКТЫ</a></li>
+                <li><a href="{% url 'contacts' %}">РЕГИСТРАЦИЯ</a></li>
+            </ul>
+            <div class="card-large">
+                <img src="{% static 'main/img/cart-large.svg' %}" alt="Корзина">
+            </div>
+        </nav>
+    </header>
+
+<main>
+    
+</main>
+<!-- Подвал -->
+<footer class="footer">
+
+  <div class="footer-container">
+    <!-- Левая колонка -->
+    <div class="footer-col">
+      <ul>
+        <li><a href="#">О НАС</a></li>
+        <li><a href="#">ЭКСКУРСИИ</a></li>
+      </ul>
+    </div>
+
+    <!-- Правая колонка -->
+    <div class="footer-col">
+      <ul>
+        <li><a href="#">ДОСТАВКА И ОПЛАТА</a></li>
+        <li><a href="#">ПРОДУКЦИЯ</a></li>
+        <li><a href="#">КОНТАКТЫ</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>      
+</main>
+</body>
+</html>
